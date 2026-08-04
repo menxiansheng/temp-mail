@@ -23,7 +23,7 @@
 
 ```bash
 # 克隆倉庫
-git clone https://github.com/your-username/temp-mail.git
+git clone https://github.com/menxiansheng/temp-mail.git
 cd temp-mail
 
 # 使用任意靜態伺服器啟動（以下任選其一）
@@ -42,7 +42,7 @@ python -m http.server 3000
 1. Fork 本倉庫
 2. 進入 **Settings → Pages**
 3. Source 選擇 `main` 分支，資料夾選 `/ (root)`
-4. 儲存後等待幾分鐘即可通過 `https://your-username.github.io/temp-mail/` 訪問
+4. 儲存後等待幾分鐘即可通過 `https://menxiansheng.github.io/temp-mail/` 訪問
 
 ## 📁 項目結構
 
