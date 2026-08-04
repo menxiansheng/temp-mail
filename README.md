@@ -40,9 +40,9 @@ python -m http.server 3000
 ### 方式二：部署到 GitHub Pages
 
 1. Fork 本倉庫
-2. 進入 **Settings → Pages**
+2. 進入你 Fork 後的倉庫 **Settings → Pages**
 3. Source 選擇 `main` 分支，資料夾選 `/ (root)`
-4. 儲存後等待幾分鐘即可通過 `https://menxiansheng.github.io/temp-mail/` 訪問
+4. 儲存後等待幾分鐘即可通過 `https://<你的用戶名>.github.io/temp-mail/` 訪問
 
 ## 📁 項目結構
 
